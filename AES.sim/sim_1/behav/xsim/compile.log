@@ -1,0 +1,39 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/doanduy/VIVADO/AES_mines/AES.srcs/sources_1/new/SBOX_pkg.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/doanduy/VIVADO/AES_mines/AES.srcs/sources_1/new/MATRIX_pkg.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/doanduy/VIVADO/AES_mines/AES.srcs/sources_1/new/AES.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AES
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/doanduy/VIVADO/AES_mines/AES.srcs/sources_1/new/CREATE_KEY.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module CREATE_KEY
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/doanduy/VIVADO/AES_mines/AES.srcs/sources_1/new/DECRYPT_HS.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module DECRYPT_HS
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/doanduy/VIVADO/AES_mines/AES.srcs/sources_1/new/Decrypt_AES.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Decrypt_AES
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/doanduy/VIVADO/AES_mines/AES.srcs/sources_1/new/Encrypt_AES.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Encrypt_AES
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/doanduy/VIVADO/AES_mines/AES.srcs/sources_1/new/Expand_round.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Expand_round
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/doanduy/VIVADO/AES_mines/AES.srcs/sources_1/new/HANDSHAKE.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module HANDSHAKE
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/doanduy/VIVADO/AES_mines/AES.srcs/sources_1/new/Inv_LRound.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Inv_LRound
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/doanduy/VIVADO/AES_mines/AES.srcs/sources_1/new/Inv_MixColumns.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Inv_MixColumns
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/doanduy/VIVADO/AES_mines/AES.srcs/sources_1/new/Inv_SubBytes.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module INV_SBOX_RAM
+INFO: [VRFC 10-311] analyzing module Inv_SubBytes
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/doanduy/VIVADO/AES_mines/AES.srcs/sources_1/new/Key_Expansion.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Key_Expansion
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/doanduy/VIVADO/AES_mines/AES.srcs/sources_1/new/LRound.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module LRound
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/doanduy/VIVADO/AES_mines/AES.srcs/sources_1/new/MixColumns.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module MixColumns
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/doanduy/VIVADO/AES_mines/AES.srcs/sources_1/new/SubBytes.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module SBOX_RAM
+INFO: [VRFC 10-311] analyzing module SubBytes
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/doanduy/VIVADO/AES_mines/AES.srcs/sources_1/new/Trans.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module TRANS_SBOX_RAM
+INFO: [VRFC 10-311] analyzing module Trans
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/doanduy/VIVADO/AES_mines/AES.srcs/sources_1/new/EN_DECRYPT.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module EN_DECRYPT
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/doanduy/VIVADO/AES_mines/AES.srcs/sim_1/new/AES_tb.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AES_tb

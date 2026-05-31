@@ -1,0 +1,1139 @@
+#-----------------------------------------------------------
+# Vivado v2022.2 (64-bit)
+# SW Build 3671981 on Fri Oct 14 04:59:54 MDT 2022
+# IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+# Start of session at: Sat May 30 22:06:48 2026
+# Process ID: 179710
+# Current directory: /home/doanduy/VIVADO/AES_mines/AES.runs/synth_1
+# Command line: vivado -log AES.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source AES.tcl
+# Log file: /home/doanduy/VIVADO/AES_mines/AES.runs/synth_1/AES.vds
+# Journal file: /home/doanduy/VIVADO/AES_mines/AES.runs/synth_1/vivado.jou
+# Running On: doanduy-Aspire-A715-76, OS: Linux, CPU Frequency: 400.000 MHz, CPU Physical cores: 8, Host memory: 16459 MB
+#-----------------------------------------------------------
+source AES.tcl -notrace
+Command: read_checkpoint -auto_incremental -incremental /home/doanduy/VIVADO/AES_mines/AES.srcs/utils_1/imports/synth_1/AES.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from /home/doanduy/VIVADO/AES_mines/AES.srcs/utils_1/imports/synth_1/AES.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top AES -part xc7a100tcsg324-1 -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 4 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 179752
+INFO: [Synth 8-11241] undeclared symbol 'REGCCE', assumed default net type 'wire' [/home/doanduy/tool/Xilinx/Vivado/2022.2/data/verilog/src/unimacro/BRAM_SINGLE_MACRO.v:2170]
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 2109.371 ; gain = 374.738 ; free physical = 1573 ; free virtual = 7236
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1527.357; parent = 1321.816; children = 205.541
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3090.863; parent = 2109.375; children = 981.488
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'AES' [/home/doanduy/VIVADO/AES_mines/AES.srcs/sources_1/new/AES.sv:158]
+INFO: [Synth 8-6157] synthesizing module 'EN_DECRYPT' [/home/doanduy/VIVADO/AES_mines/AES.srcs/sources_1/new/EN_DECRYPT.sv:134]
+INFO: [Synth 8-6157] synthesizing module 'Encrypt_AES' [/home/doanduy/VIVADO/AES_mines/AES.srcs/sources_1/new/Encrypt_AES.sv:61]
+INFO: [Synth 8-6157] synthesizing module 'SubBytes' [/home/doanduy/VIVADO/AES_mines/AES.srcs/sources_1/new/SubBytes.sv:79]
+INFO: [Synth 8-6157] synthesizing module 'SBOX_RAM' [/home/doanduy/VIVADO/AES_mines/AES.srcs/sources_1/new/SubBytes.sv:54]
+INFO: [Synth 8-6155] done synthesizing module 'SBOX_RAM' (0#1) [/home/doanduy/VIVADO/AES_mines/AES.srcs/sources_1/new/SubBytes.sv:54]
+INFO: [Synth 8-6155] done synthesizing module 'SubBytes' (0#1) [/home/doanduy/VIVADO/AES_mines/AES.srcs/sources_1/new/SubBytes.sv:79]
+INFO: [Synth 8-6157] synthesizing module 'MixColumns' [/home/doanduy/VIVADO/AES_mines/AES.srcs/sources_1/new/MixColumns.sv:66]
+INFO: [Synth 8-6155] done synthesizing module 'MixColumns' (0#1) [/home/doanduy/VIVADO/AES_mines/AES.srcs/sources_1/new/MixColumns.sv:66]
+INFO: [Synth 8-6155] done synthesizing module 'Encrypt_AES' (0#1) [/home/doanduy/VIVADO/AES_mines/AES.srcs/sources_1/new/Encrypt_AES.sv:61]
+INFO: [Synth 8-6157] synthesizing module 'LRound' [/home/doanduy/VIVADO/AES_mines/AES.srcs/sources_1/new/LRound.sv:56]
+INFO: [Synth 8-6155] done synthesizing module 'LRound' (0#1) [/home/doanduy/VIVADO/AES_mines/AES.srcs/sources_1/new/LRound.sv:56]
+INFO: [Synth 8-6157] synthesizing module 'Key_Expansion' [/home/doanduy/VIVADO/AES_mines/AES.srcs/sources_1/new/Key_Expansion.sv:73]
+INFO: [Synth 8-6157] synthesizing module 'CREATE_KEY' [/home/doanduy/VIVADO/AES_mines/AES.srcs/sources_1/new/CREATE_KEY.sv:62]
+INFO: [Synth 8-6157] synthesizing module 'Trans' [/home/doanduy/VIVADO/AES_mines/AES.srcs/sources_1/new/Trans.sv:89]
+INFO: [Synth 8-6157] synthesizing module 'TRANS_SBOX_RAM' [/home/doanduy/VIVADO/AES_mines/AES.srcs/sources_1/new/Trans.sv:65]
+INFO: [Synth 8-6155] done synthesizing module 'TRANS_SBOX_RAM' (0#1) [/home/doanduy/VIVADO/AES_mines/AES.srcs/sources_1/new/Trans.sv:65]
+INFO: [Synth 8-6155] done synthesizing module 'Trans' (0#1) [/home/doanduy/VIVADO/AES_mines/AES.srcs/sources_1/new/Trans.sv:89]
+INFO: [Synth 8-6157] synthesizing module 'Expand_round' [/home/doanduy/VIVADO/AES_mines/AES.srcs/sources_1/new/Expand_round.sv:24]
+INFO: [Synth 8-6155] done synthesizing module 'Expand_round' (0#1) [/home/doanduy/VIVADO/AES_mines/AES.srcs/sources_1/new/Expand_round.sv:24]
+INFO: [Synth 8-6155] done synthesizing module 'CREATE_KEY' (0#1) [/home/doanduy/VIVADO/AES_mines/AES.srcs/sources_1/new/CREATE_KEY.sv:62]
+INFO: [Synth 8-6155] done synthesizing module 'Key_Expansion' (0#1) [/home/doanduy/VIVADO/AES_mines/AES.srcs/sources_1/new/Key_Expansion.sv:73]
+INFO: [Synth 8-6157] synthesizing module 'DECRYPT_HS' [/home/doanduy/VIVADO/AES_mines/AES.srcs/sources_1/new/DECRYPT_HS.sv:118]
+INFO: [Synth 8-6157] synthesizing module 'Decrypt_AES' [/home/doanduy/VIVADO/AES_mines/AES.srcs/sources_1/new/Decrypt_AES.sv:61]
+INFO: [Synth 8-6157] synthesizing module 'Inv_SubBytes' [/home/doanduy/VIVADO/AES_mines/AES.srcs/sources_1/new/Inv_SubBytes.sv:80]
+INFO: [Synth 8-6157] synthesizing module 'INV_SBOX_RAM' [/home/doanduy/VIVADO/AES_mines/AES.srcs/sources_1/new/Inv_SubBytes.sv:56]
+INFO: [Synth 8-6155] done synthesizing module 'INV_SBOX_RAM' (0#1) [/home/doanduy/VIVADO/AES_mines/AES.srcs/sources_1/new/Inv_SubBytes.sv:56]
+INFO: [Synth 8-6155] done synthesizing module 'Inv_SubBytes' (0#1) [/home/doanduy/VIVADO/AES_mines/AES.srcs/sources_1/new/Inv_SubBytes.sv:80]
+INFO: [Synth 8-6157] synthesizing module 'Inv_MixColumns' [/home/doanduy/VIVADO/AES_mines/AES.srcs/sources_1/new/Inv_MixColumns.sv:26]
+INFO: [Synth 8-6155] done synthesizing module 'Inv_MixColumns' (0#1) [/home/doanduy/VIVADO/AES_mines/AES.srcs/sources_1/new/Inv_MixColumns.sv:26]
+INFO: [Synth 8-6155] done synthesizing module 'Decrypt_AES' (0#1) [/home/doanduy/VIVADO/AES_mines/AES.srcs/sources_1/new/Decrypt_AES.sv:61]
+INFO: [Synth 8-6157] synthesizing module 'Inv_LRound' [/home/doanduy/VIVADO/AES_mines/AES.srcs/sources_1/new/Inv_LRound.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'Inv_LRound' (0#1) [/home/doanduy/VIVADO/AES_mines/AES.srcs/sources_1/new/Inv_LRound.sv:53]
+INFO: [Synth 8-6157] synthesizing module 'HANDSHAKE' [/home/doanduy/VIVADO/AES_mines/AES.srcs/sources_1/new/HANDSHAKE.sv:24]
+INFO: [Synth 8-6155] done synthesizing module 'HANDSHAKE' (0#1) [/home/doanduy/VIVADO/AES_mines/AES.srcs/sources_1/new/HANDSHAKE.sv:24]
+INFO: [Synth 8-6155] done synthesizing module 'DECRYPT_HS' (0#1) [/home/doanduy/VIVADO/AES_mines/AES.srcs/sources_1/new/DECRYPT_HS.sv:118]
+INFO: [Synth 8-6155] done synthesizing module 'EN_DECRYPT' (0#1) [/home/doanduy/VIVADO/AES_mines/AES.srcs/sources_1/new/EN_DECRYPT.sv:134]
+INFO: [Synth 8-6155] done synthesizing module 'AES' (0#1) [/home/doanduy/VIVADO/AES_mines/AES.srcs/sources_1/new/AES.sv:158]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 2195.340 ; gain = 460.707 ; free physical = 1517 ; free virtual = 7182
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1527.357; parent = 1321.816; children = 205.541
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3176.832; parent = 2195.344; children = 981.488
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 2213.152 ; gain = 478.520 ; free physical = 1522 ; free virtual = 7187
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1527.357; parent = 1321.816; children = 205.541
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3194.645; parent = 2213.156; children = 981.488
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 2213.152 ; gain = 478.520 ; free physical = 1522 ; free virtual = 7187
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1527.357; parent = 1321.816; children = 205.541
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3194.645; parent = 2213.156; children = 981.488
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00.13 ; elapsed = 00:00:00.13 . Memory (MB): peak = 2213.152 ; gain = 0.000 ; free physical = 1530 ; free virtual = 7194
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/home/doanduy/VIVADO/AES_mines/AES.srcs/constrs_1/new/AES.xdc]
+Finished Parsing XDC File [/home/doanduy/VIVADO/AES_mines/AES.srcs/constrs_1/new/AES.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/home/doanduy/VIVADO/AES_mines/AES.srcs/constrs_1/new/AES.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/AES_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/AES_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2374.902 ; gain = 0.000 ; free physical = 1429 ; free virtual = 7093
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.08 ; elapsed = 00:00:00.04 . Memory (MB): peak = 2374.902 ; gain = 0.000 ; free physical = 1429 ; free virtual = 7093
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-11241] undeclared symbol 'REGCCE', assumed default net type 'wire' [/home/doanduy/tool/Xilinx/Vivado/2022.2/data/verilog/src/unimacro/BRAM_SINGLE_MACRO.v:2170]
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 2374.902 ; gain = 640.270 ; free physical = 1560 ; free virtual = 7224
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1527.357; parent = 1321.816; children = 205.541
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3324.379; parent = 2342.891; children = 981.488
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a100tcsg324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 2374.902 ; gain = 640.270 ; free physical = 1560 ; free virtual = 7224
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1527.357; parent = 1321.816; children = 205.541
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3324.379; parent = 2342.891; children = 981.488
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 2374.902 ; gain = 640.270 ; free physical = 1560 ; free virtual = 7224
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1527.357; parent = 1321.816; children = 205.541
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3324.379; parent = 2342.891; children = 981.488
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 2374.902 ; gain = 640.270 ; free physical = 1541 ; free virtual = 7208
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1527.357; parent = 1321.816; children = 205.541
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3324.379; parent = 2342.891; children = 981.488
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---XORs : 
+	   2 Input    128 Bit         XORs := 22    
+	   2 Input     32 Bit         XORs := 50    
+	   2 Input      8 Bit         XORs := 828   
+	   3 Input      8 Bit         XORs := 99    
+	   5 Input      8 Bit         XORs := 72    
+	   4 Input      8 Bit         XORs := 36    
+	   7 Input      8 Bit         XORs := 18    
+	   9 Input      8 Bit         XORs := 9     
+	   8 Input      8 Bit         XORs := 90    
++---Registers : 
+	              128 Bit    Registers := 51    
+	               32 Bit    Registers := 10    
+	                8 Bit    Registers := 160   
+	                1 Bit    Registers := 63    
++---Muxes : 
+	   2 Input  128 Bit        Muxes := 2     
+	   2 Input    8 Bit        Muxes := 576   
+	   2 Input    1 Bit        Muxes := 4     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 240 (col length:80)
+BRAMs: 270 (col length: RAMB18 80 RAMB36 40)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[0].KEY/TRANS/ts3/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[0].KEY/TRANS/ts3/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[0].KEY/TRANS/ts2/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[0].KEY/TRANS/ts2/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[0].KEY/TRANS/ts1/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[0].KEY/TRANS/ts1/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[0].KEY/TRANS/ts0/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[0].KEY/TRANS/ts0/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[1].KEY/TRANS/ts3/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[1].KEY/TRANS/ts3/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[1].KEY/TRANS/ts2/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[1].KEY/TRANS/ts2/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[1].KEY/TRANS/ts1/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[1].KEY/TRANS/ts1/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[1].KEY/TRANS/ts0/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[1].KEY/TRANS/ts0/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[2].KEY/TRANS/ts3/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[2].KEY/TRANS/ts3/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[2].KEY/TRANS/ts2/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[2].KEY/TRANS/ts2/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[2].KEY/TRANS/ts1/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[2].KEY/TRANS/ts1/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[2].KEY/TRANS/ts0/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[2].KEY/TRANS/ts0/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[3].KEY/TRANS/ts3/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[3].KEY/TRANS/ts3/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[3].KEY/TRANS/ts2/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[3].KEY/TRANS/ts2/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[3].KEY/TRANS/ts1/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[3].KEY/TRANS/ts1/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[3].KEY/TRANS/ts0/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[3].KEY/TRANS/ts0/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[4].KEY/TRANS/ts3/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[4].KEY/TRANS/ts3/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[4].KEY/TRANS/ts2/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[4].KEY/TRANS/ts2/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[4].KEY/TRANS/ts1/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[4].KEY/TRANS/ts1/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[4].KEY/TRANS/ts0/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[4].KEY/TRANS/ts0/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[5].KEY/TRANS/ts3/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[5].KEY/TRANS/ts3/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[5].KEY/TRANS/ts2/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[5].KEY/TRANS/ts2/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[5].KEY/TRANS/ts1/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[5].KEY/TRANS/ts1/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[5].KEY/TRANS/ts0/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[5].KEY/TRANS/ts0/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[6].KEY/TRANS/ts3/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[6].KEY/TRANS/ts3/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[6].KEY/TRANS/ts2/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[6].KEY/TRANS/ts2/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[6].KEY/TRANS/ts1/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[6].KEY/TRANS/ts1/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[6].KEY/TRANS/ts0/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[6].KEY/TRANS/ts0/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[7].KEY/TRANS/ts3/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[7].KEY/TRANS/ts3/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[7].KEY/TRANS/ts2/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[7].KEY/TRANS/ts2/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[7].KEY/TRANS/ts1/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[7].KEY/TRANS/ts1/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[7].KEY/TRANS/ts0/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[7].KEY/TRANS/ts0/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[8].KEY/TRANS/ts3/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[8].KEY/TRANS/ts3/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[8].KEY/TRANS/ts2/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[8].KEY/TRANS/ts2/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[8].KEY/TRANS/ts1/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[8].KEY/TRANS/ts1/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[8].KEY/TRANS/ts0/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[8].KEY/TRANS/ts0/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[9].KEY/TRANS/ts3/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[9].KEY/TRANS/ts3/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[9].KEY/TRANS/ts2/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[9].KEY/TRANS/ts2/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[9].KEY/TRANS/ts1/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[9].KEY/TRANS/ts1/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[9].KEY/TRANS/ts0/mem_reg",trying to implement using LUTRAM
+WARNING: [Synth 8-6849] Infeasible attribute ram_style = "block" set for RAM "Encrypt/KEY_EXPANSION/round[9].KEY/TRANS/ts0/mem_reg",trying to implement using LUTRAM
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:16 ; elapsed = 00:00:18 . Memory (MB): peak = 2374.902 ; gain = 640.270 ; free physical = 1590 ; free virtual = 7262
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1566.938; parent = 1361.438; children = 205.541
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3324.379; parent = 2342.891; children = 981.488
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Preliminary Mapping Report (see note below)
++---------------------------+--------------------------------+----------------+----------------------+--------------+
+|Module Name                | RTL Object                     | Inference      | Size (Depth x Width) | Primitives   | 
++---------------------------+--------------------------------+----------------+----------------------+--------------+
+|Encrypt_AES:               | SUBBYTES/s15/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s14/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s13/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s12/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s11/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s10/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s9/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s8/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s7/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s6/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s5/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s4/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s3/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s2/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s1/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s0/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s15/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s14/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s13/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s12/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s11/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s10/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s9/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s8/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s7/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s6/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s5/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s4/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s3/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s2/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s1/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s0/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s15/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s14/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s13/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s12/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s11/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s10/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s9/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s8/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s7/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s6/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s5/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s4/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s3/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s2/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s1/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s0/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s15/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s14/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s13/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s12/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s11/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s10/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s9/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s8/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s7/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s6/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s5/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s4/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s3/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s2/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s1/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s0/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s15/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s14/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s13/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s12/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s11/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s10/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s9/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s8/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s7/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s6/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s5/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s4/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s3/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s2/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s1/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s0/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s15/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s14/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s13/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s12/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s11/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s10/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s9/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s8/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s7/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s6/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s5/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s4/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s3/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s2/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s1/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s0/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s15/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s14/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s13/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s12/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s11/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s10/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s9/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s8/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s7/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s6/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s5/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s4/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s3/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s2/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s1/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s0/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s15/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s14/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s13/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s12/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s11/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s10/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s9/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s8/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s7/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s6/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s5/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s4/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s3/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s2/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s1/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s0/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s15/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s14/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s13/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s12/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s11/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s10/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s9/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s8/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s7/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s6/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s5/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s4/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s3/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s2/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s1/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s0/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/LAST_ROUND         | subbytes_shift/s15/mem_reg     | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/LAST_ROUND         | subbytes_shift/s14/mem_reg     | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/LAST_ROUND         | subbytes_shift/s13/mem_reg     | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/LAST_ROUND         | subbytes_shift/s12/mem_reg     | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/LAST_ROUND         | subbytes_shift/s11/mem_reg     | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/LAST_ROUND         | subbytes_shift/s10/mem_reg     | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/LAST_ROUND         | subbytes_shift/s9/mem_reg      | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/LAST_ROUND         | subbytes_shift/s8/mem_reg      | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/LAST_ROUND         | subbytes_shift/s7/mem_reg      | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/LAST_ROUND         | subbytes_shift/s6/mem_reg      | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/LAST_ROUND         | subbytes_shift/s5/mem_reg      | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/LAST_ROUND         | subbytes_shift/s4/mem_reg      | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/LAST_ROUND         | subbytes_shift/s3/mem_reg      | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/LAST_ROUND         | subbytes_shift/s2/mem_reg      | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/LAST_ROUND         | subbytes_shift/s1/mem_reg      | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/LAST_ROUND         | subbytes_shift/s0/mem_reg      | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[0].KEY/TRANS/ts3/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[0].KEY/TRANS/ts2/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[0].KEY/TRANS/ts1/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[0].KEY/TRANS/ts0/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[1].KEY/TRANS/ts3/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[1].KEY/TRANS/ts2/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[1].KEY/TRANS/ts1/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[1].KEY/TRANS/ts0/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[2].KEY/TRANS/ts3/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[2].KEY/TRANS/ts2/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[2].KEY/TRANS/ts1/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[2].KEY/TRANS/ts0/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[3].KEY/TRANS/ts3/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[3].KEY/TRANS/ts2/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[3].KEY/TRANS/ts1/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[3].KEY/TRANS/ts0/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[4].KEY/TRANS/ts3/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[4].KEY/TRANS/ts2/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[4].KEY/TRANS/ts1/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[4].KEY/TRANS/ts0/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[5].KEY/TRANS/ts3/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[5].KEY/TRANS/ts2/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[5].KEY/TRANS/ts1/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[5].KEY/TRANS/ts0/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[6].KEY/TRANS/ts3/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[6].KEY/TRANS/ts2/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[6].KEY/TRANS/ts1/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[6].KEY/TRANS/ts0/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[7].KEY/TRANS/ts3/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[7].KEY/TRANS/ts2/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[7].KEY/TRANS/ts1/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[7].KEY/TRANS/ts0/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[8].KEY/TRANS/ts3/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[8].KEY/TRANS/ts2/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[8].KEY/TRANS/ts1/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[8].KEY/TRANS/ts0/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[9].KEY/TRANS/ts3/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[9].KEY/TRANS/ts2/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[9].KEY/TRANS/ts1/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[9].KEY/TRANS/ts0/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is15/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is14/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is13/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is12/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is11/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is10/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is9/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is8/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is7/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is6/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is5/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is4/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is3/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is2/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is1/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is0/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is15/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is14/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is13/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is12/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is11/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is10/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is9/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is8/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is7/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is6/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is5/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is4/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is3/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is2/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is1/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is0/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is15/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is14/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is13/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is12/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is11/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is10/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is9/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is8/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is7/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is6/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is5/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is4/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is3/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is2/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is1/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is0/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is15/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is14/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is13/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is12/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is11/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is10/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is9/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is8/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is7/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is6/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is5/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is4/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is3/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is2/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is1/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is0/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is15/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is14/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is13/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is12/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is11/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is10/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is9/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is8/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is7/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is6/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is5/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is4/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is3/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is2/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is1/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is0/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is15/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is14/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is13/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is12/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is11/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is10/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is9/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is8/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is7/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is6/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is5/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is4/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is3/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is2/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is1/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is0/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is15/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is14/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is13/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is12/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is11/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is10/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is9/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is8/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is7/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is6/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is5/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is4/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is3/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is2/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is1/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is0/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is15/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is14/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is13/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is12/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is11/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is10/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is9/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is8/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is7/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is6/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is5/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is4/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is3/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is2/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is1/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is0/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is15/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is14/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is13/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is12/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is11/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is10/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is9/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is8/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is7/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is6/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is5/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is4/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is3/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is2/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is1/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is0/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/DECRYPT/LAST_ROUND | inv_subbytes/is15/mem_reg      | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/DECRYPT/LAST_ROUND | inv_subbytes/is14/mem_reg      | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/DECRYPT/LAST_ROUND | inv_subbytes/is13/mem_reg      | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/DECRYPT/LAST_ROUND | inv_subbytes/is12/mem_reg      | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/DECRYPT/LAST_ROUND | inv_subbytes/is11/mem_reg      | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/DECRYPT/LAST_ROUND | inv_subbytes/is10/mem_reg      | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/DECRYPT/LAST_ROUND | inv_subbytes/is9/mem_reg       | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/DECRYPT/LAST_ROUND | inv_subbytes/is8/mem_reg       | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/DECRYPT/LAST_ROUND | inv_subbytes/is7/mem_reg       | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/DECRYPT/LAST_ROUND | inv_subbytes/is6/mem_reg       | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/DECRYPT/LAST_ROUND | inv_subbytes/is5/mem_reg       | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/DECRYPT/LAST_ROUND | inv_subbytes/is4/mem_reg       | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/DECRYPT/LAST_ROUND | inv_subbytes/is3/mem_reg       | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/DECRYPT/LAST_ROUND | inv_subbytes/is2/mem_reg       | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/DECRYPT/LAST_ROUND | inv_subbytes/is1/mem_reg       | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/DECRYPT/LAST_ROUND | inv_subbytes/is0/mem_reg       | User Attribute | 256 x 8              | RAM64M x 12  | 
++---------------------------+--------------------------------+----------------+----------------------+--------------+
+
+Note: The table above is a preliminary report that shows the Distributed RAMs at the current stage of the synthesis flow. Some Distributed RAMs may be reimplemented as non Distributed RAM primitives later in the synthesis flow. Multiple instantiated RAMs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:19 ; elapsed = 00:00:20 . Memory (MB): peak = 2374.902 ; gain = 640.270 ; free physical = 1531 ; free virtual = 7203
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1679.609; parent = 1474.110; children = 205.541
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3324.379; parent = 2342.891; children = 981.488
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:22 ; elapsed = 00:00:23 . Memory (MB): peak = 2374.902 ; gain = 640.270 ; free physical = 1506 ; free virtual = 7177
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1727.238; parent = 1521.739; children = 205.541
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3324.379; parent = 2342.891; children = 981.488
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Final Mapping Report
++---------------------------+--------------------------------+----------------+----------------------+--------------+
+|Module Name                | RTL Object                     | Inference      | Size (Depth x Width) | Primitives   | 
++---------------------------+--------------------------------+----------------+----------------------+--------------+
+|Encrypt_AES:               | SUBBYTES/s15/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s14/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s13/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s12/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s11/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s10/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s9/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s8/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s7/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s6/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s5/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s4/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s3/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s2/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s1/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s0/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s15/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s14/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s13/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s12/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s11/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s10/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s9/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s8/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s7/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s6/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s5/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s4/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s3/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s2/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s1/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s0/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s15/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s14/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s13/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s12/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s11/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s10/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s9/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s8/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s7/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s6/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s5/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s4/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s3/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s2/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s1/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s0/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s15/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s14/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s13/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s12/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s11/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s10/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s9/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s8/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s7/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s6/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s5/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s4/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s3/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s2/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s1/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s0/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s15/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s14/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s13/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s12/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s11/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s10/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s9/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s8/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s7/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s6/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s5/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s4/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s3/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s2/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s1/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s0/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s15/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s14/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s13/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s12/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s11/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s10/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s9/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s8/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s7/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s6/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s5/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s4/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s3/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s2/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s1/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s0/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s15/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s14/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s13/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s12/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s11/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s10/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s9/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s8/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s7/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s6/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s5/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s4/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s3/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s2/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s1/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s0/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s15/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s14/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s13/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s12/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s11/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s10/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s9/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s8/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s7/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s6/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s5/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s4/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s3/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s2/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s1/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s0/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s15/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s14/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s13/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s12/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s11/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s10/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s9/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s8/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s7/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s6/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s5/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s4/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s3/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s2/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s1/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt_AES:               | SUBBYTES/s0/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/LAST_ROUND         | subbytes_shift/s15/mem_reg     | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/LAST_ROUND         | subbytes_shift/s14/mem_reg     | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/LAST_ROUND         | subbytes_shift/s13/mem_reg     | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/LAST_ROUND         | subbytes_shift/s12/mem_reg     | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/LAST_ROUND         | subbytes_shift/s11/mem_reg     | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/LAST_ROUND         | subbytes_shift/s10/mem_reg     | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/LAST_ROUND         | subbytes_shift/s9/mem_reg      | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/LAST_ROUND         | subbytes_shift/s8/mem_reg      | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/LAST_ROUND         | subbytes_shift/s7/mem_reg      | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/LAST_ROUND         | subbytes_shift/s6/mem_reg      | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/LAST_ROUND         | subbytes_shift/s5/mem_reg      | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/LAST_ROUND         | subbytes_shift/s4/mem_reg      | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/LAST_ROUND         | subbytes_shift/s3/mem_reg      | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/LAST_ROUND         | subbytes_shift/s2/mem_reg      | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/LAST_ROUND         | subbytes_shift/s1/mem_reg      | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/LAST_ROUND         | subbytes_shift/s0/mem_reg      | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[0].KEY/TRANS/ts3/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[0].KEY/TRANS/ts2/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[0].KEY/TRANS/ts1/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[0].KEY/TRANS/ts0/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[1].KEY/TRANS/ts3/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[1].KEY/TRANS/ts2/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[1].KEY/TRANS/ts1/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[1].KEY/TRANS/ts0/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[2].KEY/TRANS/ts3/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[2].KEY/TRANS/ts2/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[2].KEY/TRANS/ts1/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[2].KEY/TRANS/ts0/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[3].KEY/TRANS/ts3/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[3].KEY/TRANS/ts2/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[3].KEY/TRANS/ts1/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[3].KEY/TRANS/ts0/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[4].KEY/TRANS/ts3/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[4].KEY/TRANS/ts2/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[4].KEY/TRANS/ts1/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[4].KEY/TRANS/ts0/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[5].KEY/TRANS/ts3/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[5].KEY/TRANS/ts2/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[5].KEY/TRANS/ts1/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[5].KEY/TRANS/ts0/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[6].KEY/TRANS/ts3/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[6].KEY/TRANS/ts2/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[6].KEY/TRANS/ts1/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[6].KEY/TRANS/ts0/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[7].KEY/TRANS/ts3/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[7].KEY/TRANS/ts2/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[7].KEY/TRANS/ts1/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[7].KEY/TRANS/ts0/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[8].KEY/TRANS/ts3/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[8].KEY/TRANS/ts2/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[8].KEY/TRANS/ts1/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[8].KEY/TRANS/ts0/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[9].KEY/TRANS/ts3/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[9].KEY/TRANS/ts2/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[9].KEY/TRANS/ts1/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Encrypt/KEY_EXPANSION      | round[9].KEY/TRANS/ts0/mem_reg | Implied        | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is15/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is14/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is13/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is12/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is11/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is10/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is9/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is8/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is7/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is6/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is5/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is4/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is3/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is2/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is1/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is0/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is15/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is14/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is13/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is12/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is11/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is10/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is9/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is8/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is7/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is6/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is5/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is4/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is3/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is2/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is1/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is0/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is15/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is14/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is13/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is12/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is11/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is10/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is9/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is8/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is7/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is6/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is5/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is4/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is3/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is2/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is1/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is0/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is15/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is14/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is13/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is12/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is11/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is10/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is9/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is8/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is7/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is6/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is5/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is4/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is3/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is2/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is1/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is0/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is15/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is14/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is13/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is12/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is11/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is10/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is9/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is8/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is7/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is6/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is5/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is4/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is3/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is2/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is1/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is0/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is15/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is14/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is13/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is12/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is11/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is10/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is9/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is8/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is7/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is6/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is5/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is4/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is3/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is2/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is1/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is0/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is15/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is14/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is13/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is12/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is11/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is10/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is9/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is8/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is7/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is6/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is5/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is4/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is3/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is2/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is1/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is0/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is15/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is14/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is13/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is12/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is11/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is10/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is9/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is8/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is7/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is6/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is5/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is4/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is3/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is2/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is1/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is0/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is15/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is14/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is13/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is12/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is11/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is10/mem_reg           | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is9/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is8/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is7/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is6/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is5/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is4/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is3/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is2/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is1/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Decrypt_AES:               | Inv_Sub/is0/mem_reg            | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/DECRYPT/LAST_ROUND | inv_subbytes/is15/mem_reg      | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/DECRYPT/LAST_ROUND | inv_subbytes/is14/mem_reg      | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/DECRYPT/LAST_ROUND | inv_subbytes/is13/mem_reg      | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/DECRYPT/LAST_ROUND | inv_subbytes/is12/mem_reg      | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/DECRYPT/LAST_ROUND | inv_subbytes/is11/mem_reg      | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/DECRYPT/LAST_ROUND | inv_subbytes/is10/mem_reg      | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/DECRYPT/LAST_ROUND | inv_subbytes/is9/mem_reg       | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/DECRYPT/LAST_ROUND | inv_subbytes/is8/mem_reg       | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/DECRYPT/LAST_ROUND | inv_subbytes/is7/mem_reg       | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/DECRYPT/LAST_ROUND | inv_subbytes/is6/mem_reg       | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/DECRYPT/LAST_ROUND | inv_subbytes/is5/mem_reg       | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/DECRYPT/LAST_ROUND | inv_subbytes/is4/mem_reg       | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/DECRYPT/LAST_ROUND | inv_subbytes/is3/mem_reg       | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/DECRYPT/LAST_ROUND | inv_subbytes/is2/mem_reg       | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/DECRYPT/LAST_ROUND | inv_subbytes/is1/mem_reg       | User Attribute | 256 x 8              | RAM64M x 12  | 
+|Encrypt/DECRYPT/LAST_ROUND | inv_subbytes/is0/mem_reg       | User Attribute | 256 x 8              | RAM64M x 12  | 
++---------------------------+--------------------------------+----------------+----------------------+--------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:27 ; elapsed = 00:00:29 . Memory (MB): peak = 2414.395 ; gain = 679.762 ; free physical = 1407 ; free virtual = 7079
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1728.582; parent = 1523.083; children = 205.541
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3395.887; parent = 2414.398; children = 981.488
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:30 ; elapsed = 00:00:32 . Memory (MB): peak = 2414.395 ; gain = 679.762 ; free physical = 1438 ; free virtual = 7109
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1730.988; parent = 1525.489; children = 205.541
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3395.887; parent = 2414.398; children = 981.488
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:30 ; elapsed = 00:00:32 . Memory (MB): peak = 2414.395 ; gain = 679.762 ; free physical = 1438 ; free virtual = 7109
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1730.988; parent = 1525.489; children = 205.541
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3395.887; parent = 2414.398; children = 981.488
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:31 ; elapsed = 00:00:33 . Memory (MB): peak = 2414.395 ; gain = 679.762 ; free physical = 1432 ; free virtual = 7103
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1734.602; parent = 1529.103; children = 205.541
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3395.887; parent = 2414.398; children = 981.488
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:31 ; elapsed = 00:00:33 . Memory (MB): peak = 2414.395 ; gain = 679.762 ; free physical = 1439 ; free virtual = 7111
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1734.672; parent = 1529.173; children = 205.541
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3395.887; parent = 2414.398; children = 981.488
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:32 ; elapsed = 00:00:33 . Memory (MB): peak = 2414.395 ; gain = 679.762 ; free physical = 1439 ; free virtual = 7111
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1736.406; parent = 1530.907; children = 205.541
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3395.887; parent = 2414.398; children = 981.488
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:32 ; elapsed = 00:00:33 . Memory (MB): peak = 2414.395 ; gain = 679.762 ; free physical = 1439 ; free virtual = 7111
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1736.449; parent = 1530.950; children = 205.541
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3395.887; parent = 2414.398; children = 981.488
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |LUT1   |     1|
+|2     |LUT2   |  2565|
+|3     |LUT3   |   396|
+|4     |LUT4   |  1307|
+|5     |LUT5   |  1535|
+|6     |LUT6   |  4833|
+|7     |RAM64M |  4320|
+|8     |FDRE   |  6910|
++------+-------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:32 ; elapsed = 00:00:33 . Memory (MB): peak = 2414.395 ; gain = 679.762 ; free physical = 1439 ; free virtual = 7111
+Synthesis current peak Physical Memory [PSS] (MB): peak = 1736.449; parent = 1530.950; children = 205.541
+Synthesis current peak Virtual Memory [VSS] (MB): peak = 3395.887; parent = 2414.398; children = 981.488
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 81 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:29 ; elapsed = 00:00:31 . Memory (MB): peak = 2414.395 ; gain = 518.012 ; free physical = 1493 ; free virtual = 7164
+Synthesis Optimization Complete : Time (s): cpu = 00:00:32 ; elapsed = 00:00:34 . Memory (MB): peak = 2414.402 ; gain = 679.762 ; free physical = 1493 ; free virtual = 7164
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00.18 ; elapsed = 00:00:00.19 . Memory (MB): peak = 2414.402 ; gain = 0.000 ; free physical = 1609 ; free virtual = 7280
+INFO: [Netlist 29-17] Analyzing 4320 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 1 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2441.375 ; gain = 0.000 ; free physical = 1555 ; free virtual = 7226
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 4320 instances were transformed.
+  RAM64M => RAM64M (RAMD64E(x4)): 4320 instances
+
+Synth Design complete, checksum: ef88020a
+INFO: [Common 17-83] Releasing license: Synthesis
+61 Infos, 81 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:40 ; elapsed = 00:00:40 . Memory (MB): peak = 2441.375 ; gain = 1034.875 ; free physical = 1715 ; free virtual = 7387
+INFO: [Common 17-1381] The checkpoint '/home/doanduy/VIVADO/AES_mines/AES.runs/synth_1/AES.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file AES_utilization_synth.rpt -pb AES_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Sat May 30 22:07:36 2026...

@@ -1,0 +1,4 @@
+Time resolution is 1 ps
+ENC = 3925841d02dc09fbdc118597196a0b32
+DEC = 3243f6a8885a308d313198a2e0370734
+$finish called at time : 10785 ns : File "/home/doanduy/VIVADO/AES_mines/AES.srcs/sim_1/new/AES_tb.sv" Line 168

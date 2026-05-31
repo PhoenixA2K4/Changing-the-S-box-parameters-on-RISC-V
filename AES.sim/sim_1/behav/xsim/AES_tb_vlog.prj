@@ -1,0 +1,27 @@
+# compile verilog/system verilog design source files
+sv xil_defaultlib  \
+"../../../../AES.srcs/sources_1/new/SBOX_pkg.sv" \
+"../../../../AES.srcs/sources_1/new/MATRIX_pkg.sv" \
+"../../../../AES.srcs/sources_1/new/AES.sv" \
+"../../../../AES.srcs/sources_1/new/CREATE_KEY.sv" \
+"../../../../AES.srcs/sources_1/new/DECRYPT_HS.sv" \
+"../../../../AES.srcs/sources_1/new/Decrypt_AES.sv" \
+"../../../../AES.srcs/sources_1/new/Encrypt_AES.sv" \
+"../../../../AES.srcs/sources_1/new/Expand_round.sv" \
+"../../../../AES.srcs/sources_1/new/HANDSHAKE.sv" \
+"../../../../AES.srcs/sources_1/new/Inv_LRound.sv" \
+"../../../../AES.srcs/sources_1/new/Inv_MixColumns.sv" \
+"../../../../AES.srcs/sources_1/new/Inv_SubBytes.sv" \
+"../../../../AES.srcs/sources_1/new/Key_Expansion.sv" \
+"../../../../AES.srcs/sources_1/new/LRound.sv" \
+"../../../../AES.srcs/sources_1/new/MixColumns.sv" \
+"../../../../AES.srcs/sources_1/new/SubBytes.sv" \
+"../../../../AES.srcs/sources_1/new/Trans.sv" \
+"../../../../AES.srcs/sources_1/new/EN_DECRYPT.sv" \
+"../../../../AES.srcs/sim_1/new/AES_tb.sv" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

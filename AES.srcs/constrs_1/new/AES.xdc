@@ -1,0 +1,8 @@
+create_clock -period 10.000 -name clk -waveform {0.000 5.000} -add [get_ports clk]
+
+create_pblock pblock_1
+add_cells_to_pblock [get_pblocks pblock_1] -top
+resize_pblock [get_pblocks pblock_1] -add {SLICE_X4Y6:SLICE_X79Y159}
+resize_pblock [get_pblocks pblock_1] -add {DSP48_X0Y4:DSP48_X2Y63}
+resize_pblock [get_pblocks pblock_1] -add {RAMB18_X0Y63:RAMB18_X2Y4}
+resize_pblock [get_pblocks pblock_1] -add {RAMB36_X0Y31:RAMB36_X2Y2}

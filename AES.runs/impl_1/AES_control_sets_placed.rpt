@@ -1,0 +1,181 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2022.2 (lin64) Build 3671981 Fri Oct 14 04:59:54 MDT 2022
+| Date         : Sat May 30 22:08:53 2026
+| Host         : doanduy-Aspire-A715-76 running 64-bit Ubuntu 22.04.5 LTS
+| Command      : report_control_sets -verbose -file AES_control_sets_placed.rpt
+| Design       : AES
+| Device       : xc7a100t
+------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Total control sets                                       |   103 |
+|    Minimum number of control sets                        |   103 |
+|    Addition due to synthesis replication                 |     0 |
+|    Addition due to physical synthesis replication        |     0 |
+| Unused register locations in slices containing registers |    10 |
++----------------------------------------------------------+-------+
+* Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
+** Run report_qor_suggestions for automated merging and remapping suggestions
+
+
+2. Histogram
+------------
+
++--------------------+-------+
+|       Fanout       | Count |
++--------------------+-------+
+| Total control sets |   103 |
+| >= 0 to < 4        |     0 |
+| >= 4 to < 6        |     0 |
+| >= 6 to < 8        |     0 |
+| >= 8 to < 10       |     0 |
+| >= 10 to < 12      |     0 |
+| >= 12 to < 14      |     0 |
+| >= 14 to < 16      |     0 |
+| >= 16              |   103 |
++--------------------+-------+
+* Control sets can be remapped at either synth_design or opt_design
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |              42 |           41 |
+| No           | No                    | Yes                    |               0 |            0 |
+| No           | Yes                   | No                     |               0 |            0 |
+| Yes          | No                    | No                     |            4308 |         1668 |
+| Yes          | No                    | Yes                    |               0 |            0 |
+| Yes          | Yes                   | No                     |            2560 |         1092 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++--------------+-------------------------------------------------------------------+------------------------------------------------+------------------+----------------+--------------+
+| Clock Signal |                           Enable Signal                           |                Set/Reset Signal                | Slice Load Count | Bel Load Count | Bels / Slice |
++--------------+-------------------------------------------------------------------+------------------------------------------------+------------------+----------------+--------------+
+|  clk         | rst                                                               |                                                |               20 |             20 |         1.00 |
+|  clk         | Encrypt/KEY_EXPANSION/round[0].KEY/EXPAND/en_R                    |                                                |               16 |             32 |         2.00 |
+|  clk         | Encrypt/KEY_EXPANSION/round[1].KEY/EXPAND/en_R                    |                                                |               14 |             32 |         2.29 |
+|  clk         | Encrypt/KEY_EXPANSION/round[2].KEY/EXPAND/en_R                    |                                                |               16 |             32 |         2.00 |
+|  clk         | Encrypt/KEY_EXPANSION/round[3].KEY/EXPAND/en_R                    |                                                |               14 |             32 |         2.29 |
+|  clk         | Encrypt/KEY_EXPANSION/round[4].KEY/EXPAND/en_R                    |                                                |               15 |             32 |         2.13 |
+|  clk         | Encrypt/KEY_EXPANSION/round[5].KEY/EXPAND/en_R                    |                                                |               14 |             32 |         2.29 |
+|  clk         | Encrypt/KEY_EXPANSION/round[6].KEY/EXPAND/en_R                    |                                                |               15 |             32 |         2.13 |
+|  clk         | Encrypt/KEY_EXPANSION/round[7].KEY/EXPAND/en_R                    |                                                |               16 |             32 |         2.00 |
+|  clk         | Encrypt/KEY_EXPANSION/round[8].KEY/EXPAND/en_R                    |                                                |               13 |             32 |         2.46 |
+|  clk         | start                                                             |                                                |               13 |             32 |         2.46 |
+|  clk         |                                                                   |                                                |               41 |             42 |         1.02 |
+|  clk         | Encrypt/LAST_ROUND/subbytes_shift/s14/sbox_addr_7_sn_1            |                                                |               25 |            100 |         4.00 |
+|  clk         | Encrypt/LAST_ROUND/subbytes_shift/s14/sbox_we_0                   |                                                |               25 |            100 |         4.00 |
+|  clk         | Encrypt/LAST_ROUND/subbytes_shift/s14/sbox_we_1                   |                                                |               25 |            100 |         4.00 |
+|  clk         | Encrypt/LAST_ROUND/subbytes_shift/s14/sbox_addr_6_sn_1            |                                                |               25 |            100 |         4.00 |
+|  clk         | Encrypt/round[6].encrypt/SUBBYTES/E[0]                            |                                                |               51 |            128 |         2.51 |
+|  clk         | Encrypt/round[2].encrypt/MIXCOLUMNS/en_next                       | Encrypt/DECRYPT/round[0].decrypt/Inv_Sub/SR[0] |               56 |            128 |         2.29 |
+|  clk         | Encrypt/round[8].encrypt/SUBBYTES/E[0]                            |                                                |               46 |            128 |         2.78 |
+|  clk         | Encrypt/round[3].encrypt/SUBBYTES/E[0]                            |                                                |               55 |            128 |         2.33 |
+|  clk         | Encrypt/round[8].encrypt/MIXCOLUMNS/en_next                       |                                                |               57 |            128 |         2.25 |
+|  clk         | Encrypt/round[7].encrypt/SUBBYTES/E[0]                            |                                                |               50 |            128 |         2.56 |
+|  clk         | Encrypt/round[2].encrypt/SUBBYTES/E[0]                            |                                                |               55 |            128 |         2.33 |
+|  clk         | Encrypt/round[7].encrypt/MIXCOLUMNS/en_next                       | Encrypt/DECRYPT/round[0].decrypt/Inv_Sub/SR[0] |               52 |            128 |         2.46 |
+|  clk         | Encrypt/round[3].encrypt/MIXCOLUMNS/en_next                       | Encrypt/DECRYPT/round[0].decrypt/Inv_Sub/SR[0] |               50 |            128 |         2.56 |
+|  clk         | Encrypt/round[6].encrypt/MIXCOLUMNS/en_next                       | Encrypt/DECRYPT/round[0].decrypt/Inv_Sub/SR[0] |               50 |            128 |         2.56 |
+|  clk         | Encrypt/round[5].encrypt/SUBBYTES/E[0]                            |                                                |               52 |            128 |         2.46 |
+|  clk         | Encrypt/round[5].encrypt/MIXCOLUMNS/en_next                       | Encrypt/DECRYPT/round[0].decrypt/Inv_Sub/SR[0] |               55 |            128 |         2.33 |
+|  clk         | Encrypt/round[4].encrypt/SUBBYTES/E[0]                            |                                                |               55 |            128 |         2.33 |
+|  clk         | Encrypt/round[4].encrypt/MIXCOLUMNS/en_next                       | Encrypt/DECRYPT/round[0].decrypt/Inv_Sub/SR[0] |               52 |            128 |         2.46 |
+|  clk         | Encrypt/KEY_EXPANSION/round[0].KEY/TRANS/E[0]                     |                                                |               26 |            128 |         4.92 |
+|  clk         | Encrypt/KEY_EXPANSION/round[1].KEY/TRANS/E[0]                     |                                                |               27 |            128 |         4.74 |
+|  clk         | Encrypt/KEY_EXPANSION/round[2].KEY/TRANS/E[0]                     |                                                |               26 |            128 |         4.92 |
+|  clk         | Encrypt/KEY_EXPANSION/round[3].KEY/TRANS/E[0]                     |                                                |               31 |            128 |         4.13 |
+|  clk         | Encrypt/KEY_EXPANSION/round[4].KEY/TRANS/E[0]                     |                                                |               26 |            128 |         4.92 |
+|  clk         | Encrypt/KEY_EXPANSION/round[5].KEY/TRANS/E[0]                     |                                                |               28 |            128 |         4.57 |
+|  clk         | Encrypt/KEY_EXPANSION/round[6].KEY/TRANS/E[0]                     |                                                |               31 |            128 |         4.13 |
+|  clk         | Encrypt/KEY_EXPANSION/round[7].KEY/TRANS/E[0]                     |                                                |               29 |            128 |         4.41 |
+|  clk         | Encrypt/KEY_EXPANSION/round[8].KEY/TRANS/E[0]                     |                                                |               32 |            128 |         4.00 |
+|  clk         | Encrypt/KEY_EXPANSION/round[9].KEY/TRANS/E[0]                     |                                                |               32 |            128 |         4.00 |
+|  clk         | Encrypt/LAST_ROUND/subbytes_shift/flag                            | Encrypt/DECRYPT/round[0].decrypt/Inv_Sub/SR[0] |               54 |            128 |         2.37 |
+|  clk         | Encrypt/LAST_ROUND/subbytes_shift/en_MixColumns_reg_0[0]          |                                                |               64 |            128 |         2.00 |
+|  clk         | Encrypt/LAST_ROUND/en_tmp                                         | Encrypt/DECRYPT/round[0].decrypt/Inv_Sub/SR[0] |               48 |            128 |         2.67 |
+|  clk         | start                                                             | Encrypt/DECRYPT/round[0].decrypt/Inv_Sub/SR[0] |               47 |            128 |         2.72 |
+|  clk         | Encrypt/round[1].encrypt/SUBBYTES/E[0]                            |                                                |               54 |            128 |         2.37 |
+|  clk         | Encrypt/DECRYPT/round[6].decrypt/Inv_Sub/E[0]                     |                                                |               62 |            128 |         2.06 |
+|  clk         | Encrypt/DECRYPT/round[7].decrypt/Inv_Mix/en_next_reg_0[0]         | Encrypt/DECRYPT/round[0].decrypt/Inv_Sub/SR[0] |               57 |            128 |         2.25 |
+|  clk         | Encrypt/DECRYPT/round[8].decrypt/Inv_Sub/E[0]                     |                                                |               64 |            128 |         2.00 |
+|  clk         | Encrypt/DECRYPT/round[8].decrypt/Inv_Mix/en_next_reg_0[0]         | Encrypt/DECRYPT/round[0].decrypt/Inv_Sub/SR[0] |               54 |            128 |         2.37 |
+|  clk         | Encrypt/DECRYPT/round[7].decrypt/Inv_Sub/E[0]                     |                                                |               60 |            128 |         2.13 |
+|  clk         | Encrypt/DECRYPT/round[6].decrypt/Inv_Mix/en_next_reg_0[0]         | Encrypt/DECRYPT/round[0].decrypt/Inv_Sub/SR[0] |               65 |            128 |         1.97 |
+|  clk         | Encrypt/DECRYPT/round[5].decrypt/Inv_Sub/E[0]                     |                                                |               60 |            128 |         2.13 |
+|  clk         | Encrypt/DECRYPT/LAST_ROUND/inv_subbytes/en_InvMix_reg_0[0]        |                                                |               54 |            128 |         2.37 |
+|  clk         | Encrypt/round[0].encrypt/MIXCOLUMNS/E[0]                          | Encrypt/DECRYPT/round[0].decrypt/Inv_Sub/SR[0] |               49 |            128 |         2.61 |
+|  clk         | Encrypt/DECRYPT/round[5].decrypt/Inv_Mix/en_next_reg_0[0]         | Encrypt/DECRYPT/round[0].decrypt/Inv_Sub/SR[0] |               53 |            128 |         2.42 |
+|  clk         | Encrypt/DECRYPT/round[4].decrypt/Inv_Sub/E[0]                     |                                                |               64 |            128 |         2.00 |
+|  clk         | Encrypt/DECRYPT/round[3].decrypt/Inv_Sub/E[0]                     |                                                |               66 |            128 |         1.94 |
+|  clk         | Encrypt/DECRYPT/round[1].decrypt/Inv_Mix/en_next_reg_0[0]         | Encrypt/DECRYPT/round[0].decrypt/Inv_Sub/SR[0] |               57 |            128 |         2.25 |
+|  clk         | Encrypt/DECRYPT/round[0].decrypt/Inv_Mix/en_next_reg_0[0]         | Encrypt/DECRYPT/round[0].decrypt/Inv_Sub/SR[0] |               55 |            128 |         2.33 |
+|  clk         | Encrypt/DECRYPT/round[2].decrypt/Inv_Sub/E[0]                     |                                                |               65 |            128 |         1.97 |
+|  clk         | Encrypt/DECRYPT/round[1].decrypt/Inv_Sub/E[0]                     |                                                |               64 |            128 |         2.00 |
+|  clk         | Encrypt/round[0].encrypt/SUBBYTES/en_MixColumns_reg_0[0]          |                                                |               53 |            128 |         2.42 |
+|  clk         | Encrypt/DECRYPT/round[4].decrypt/Inv_Mix/en_next_reg_0[0]         | Encrypt/DECRYPT/round[0].decrypt/Inv_Sub/SR[0] |               69 |            128 |         1.86 |
+|  clk         | Encrypt/round[1].encrypt/MIXCOLUMNS/en_next                       | Encrypt/DECRYPT/round[0].decrypt/Inv_Sub/SR[0] |               57 |            128 |         2.25 |
+|  clk         | Encrypt/DECRYPT/round[0].decrypt/Inv_Sub/E[0]                     |                                                |               63 |            128 |         2.03 |
+|  clk         | Encrypt/DECRYPT/round[3].decrypt/Inv_Mix/en_next_reg_0[0]         | Encrypt/DECRYPT/round[0].decrypt/Inv_Sub/SR[0] |               56 |            128 |         2.29 |
+|  clk         | Encrypt/DECRYPT/round[2].decrypt/Inv_Mix/en_next_reg_0[0]         | Encrypt/DECRYPT/round[0].decrypt/Inv_Sub/SR[0] |               56 |            128 |         2.29 |
+|  clk         | Encrypt/DECRYPT/round[8].decrypt/Inv_Sub/is1/inv_sbox_addr_6_sn_1 |                                                |               84 |            336 |         4.00 |
+|  clk         | Encrypt/DECRYPT/round[8].decrypt/Inv_Sub/is1/inv_sbox_addr_7_sn_1 |                                                |               84 |            336 |         4.00 |
+|  clk         | Encrypt/DECRYPT/round[8].decrypt/Inv_Sub/is1/inv_sbox_we_0        |                                                |               84 |            336 |         4.00 |
+|  clk         | Encrypt/DECRYPT/round[8].decrypt/Inv_Sub/is1/inv_sbox_we_1        |                                                |               84 |            336 |         4.00 |
+|  clk         | Encrypt/round[2].encrypt/SUBBYTES/s13/sbox_addr_6_sn_1            |                                                |              115 |            460 |         4.00 |
+|  clk         | Encrypt/KEY_EXPANSION/round[4].KEY/TRANS/ts2/sbox_addr_6_sn_1     |                                                |              115 |            460 |         4.00 |
+|  clk         | Encrypt/KEY_EXPANSION/round[4].KEY/TRANS/ts2/sbox_addr_7_sn_1     |                                                |              115 |            460 |         4.00 |
+|  clk         | Encrypt/KEY_EXPANSION/round[4].KEY/TRANS/ts2/sbox_we_0            |                                                |              115 |            460 |         4.00 |
+|  clk         | Encrypt/KEY_EXPANSION/round[4].KEY/TRANS/ts2/sbox_we_1            |                                                |              115 |            460 |         4.00 |
+|  clk         | Encrypt/round[2].encrypt/SUBBYTES/s13/sbox_we_0                   |                                                |              115 |            460 |         4.00 |
+|  clk         | Encrypt/round[0].encrypt/SUBBYTES/s13/sbox_we_1                   |                                                |              115 |            460 |         4.00 |
+|  clk         | Encrypt/round[0].encrypt/SUBBYTES/s13/sbox_we_0                   |                                                |              115 |            460 |         4.00 |
+|  clk         | Encrypt/round[0].encrypt/SUBBYTES/s13/sbox_addr_7_sn_1            |                                                |              115 |            460 |         4.00 |
+|  clk         | Encrypt/round[0].encrypt/SUBBYTES/s13/sbox_addr_6_sn_1            |                                                |              115 |            460 |         4.00 |
+|  clk         | Encrypt/round[5].encrypt/SUBBYTES/s13/sbox_addr_6_sn_1            |                                                |              115 |            460 |         4.00 |
+|  clk         | Encrypt/round[5].encrypt/SUBBYTES/s13/sbox_addr_7_sn_1            |                                                |              115 |            460 |         4.00 |
+|  clk         | Encrypt/round[5].encrypt/SUBBYTES/s13/sbox_we_0                   |                                                |              115 |            460 |         4.00 |
+|  clk         | Encrypt/round[5].encrypt/SUBBYTES/s13/sbox_we_1                   |                                                |              115 |            460 |         4.00 |
+|  clk         | Encrypt/round[2].encrypt/SUBBYTES/s13/sbox_we_1                   |                                                |              115 |            460 |         4.00 |
+|  clk         | Encrypt/round[2].encrypt/SUBBYTES/s13/sbox_addr_7_sn_1            |                                                |              115 |            460 |         4.00 |
+|  clk         | Encrypt/round[7].encrypt/SUBBYTES/s13/sbox_addr_6_sn_1            |                                                |              115 |            460 |         4.00 |
+|  clk         | Encrypt/round[7].encrypt/SUBBYTES/s13/sbox_addr_7_sn_1            |                                                |              115 |            460 |         4.00 |
+|  clk         | Encrypt/round[7].encrypt/SUBBYTES/s13/sbox_we_0                   |                                                |              115 |            460 |         4.00 |
+|  clk         | Encrypt/round[7].encrypt/SUBBYTES/s13/sbox_we_1                   |                                                |              115 |            460 |         4.00 |
+|  clk         | Encrypt/DECRYPT/round[3].decrypt/Inv_Sub/is1/inv_sbox_addr_6_sn_1 |                                                |              132 |            528 |         4.00 |
+|  clk         | Encrypt/DECRYPT/round[3].decrypt/Inv_Sub/is1/inv_sbox_we_1        |                                                |              132 |            528 |         4.00 |
+|  clk         | Encrypt/DECRYPT/round[3].decrypt/Inv_Sub/is1/inv_sbox_we_0        |                                                |              132 |            528 |         4.00 |
+|  clk         | Encrypt/DECRYPT/round[3].decrypt/Inv_Sub/is1/inv_sbox_addr_7_sn_1 |                                                |              132 |            528 |         4.00 |
+|  clk         | Encrypt/DECRYPT/LAST_ROUND/inv_subbytes/is1/inv_sbox_addr_6_sn_1  |                                                |              132 |            528 |         4.00 |
+|  clk         | Encrypt/DECRYPT/LAST_ROUND/inv_subbytes/is1/inv_sbox_we_1         |                                                |              132 |            528 |         4.00 |
+|  clk         | Encrypt/DECRYPT/LAST_ROUND/inv_subbytes/is1/inv_sbox_we_0         |                                                |              132 |            528 |         4.00 |
+|  clk         | Encrypt/DECRYPT/round[6].decrypt/Inv_Sub/is1/inv_sbox_addr_6_sn_1 |                                                |              132 |            528 |         4.00 |
+|  clk         | Encrypt/DECRYPT/round[6].decrypt/Inv_Sub/is1/inv_sbox_addr_7_sn_1 |                                                |              132 |            528 |         4.00 |
+|  clk         | Encrypt/DECRYPT/round[6].decrypt/Inv_Sub/is1/inv_sbox_we_0        |                                                |              132 |            528 |         4.00 |
+|  clk         | Encrypt/DECRYPT/round[6].decrypt/Inv_Sub/is1/inv_sbox_we_1        |                                                |              132 |            528 |         4.00 |
+|  clk         | Encrypt/DECRYPT/LAST_ROUND/inv_subbytes/is1/inv_sbox_addr_7_sn_1  |                                                |              132 |            528 |         4.00 |
++--------------+-------------------------------------------------------------------+------------------------------------------------+------------------+----------------+--------------+
+
+
